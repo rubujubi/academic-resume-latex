@@ -1,0 +1,375 @@
+%-------------------------
+% Resume in Latex
+% Author : Ran Cheng
+% Adapted from: Indu dwivedi, Sourabh Bajaj
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[charter]{mathdesign} % Bitstream Charter
+\usepackage{fontspec}
+\usepackage{xeCJK}
+\setCJKmainfont{Songti SC}
+% \usepackage{newpxtext,newpxmath} % Palatino
+\usepackage{longtable}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{xcolor}
+\usepackage{bibentry}
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% bibtex for publication
+\bibliographystyle{plain}
+\nobibliography{resume.bib}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.50in}
+\addtolength{\evensidemargin}{-0.50in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+% Define colors
+\definecolor{linkblue}{RGB}{111, 153, 222}
+\definecolor{titleblue}{RGB}{46, 116, 181}
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-6pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[2]{
+  \item\small{
+    \textbf{#1}{: #2 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeItemNoBullet}[2]{
+  \item[]\small{
+    \hspace{-9pt}\textbf{#1}{: #2 \vspace{-6pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item[]
+  \begin{tabular*}{0.98\textwidth}{l@{\extracolsep{\fill}}r}
+      \hspace{-10pt}\textbf{#1} & #2 \\
+      \hspace{-10pt}\textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+
+\renewcommand{\labelitemii}{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+% custom commands
+\newcommand{\shorterSection}[1]{\vspace{-10pt}\section{#1}}
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING-----------------
+% you can generate your own qr code here: https://www.the-qrcode-generator.com/
+% and convert the svg image you exported to pdf here: https://cloudconvert.com/svg-to-pdf
+% then import the graph in the title like this:
+
+\begin{table}[]
+\begin{tabular*}{\textwidth}{lc@{\extracolsep{\fill}}r}
+\begin{tabular}{l}
+\textbf{\huge \textcolor{titleblue}{Ru Ji}} \\
+\\
+\end{tabular}  &  & \begin{tabular}{@{}rr@{}} \textcolor{titleblue}{\includegraphics[width=0.017\linewidth]{imgs/location(1).pdf}} 加拿大安大略省万锦市 Simcoe Prom 38号，L6G 0H7 &\\
+{\includegraphics[width=0.017\linewidth]{imgs/email(1).pdf}} rubujubi@gmail.com   &\\ {\includegraphics[width=0.017\linewidth]{imgs/phone.pdf}} (+1)2267898362                  &                   \\
+               
+\end{tabular}  \\ 
+\end{tabular*}
+\end{table}
+\vspace*{-10mm}
+
+
+%-----------EDUCATION-----------------
+\shorterSection{\textcolor{titleblue}{教育经历}}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {滑铁卢大学，计算机科学}{加拿大滑铁卢} {数学硕士（研究型）}{2022年1月 - 2024年1月}{
+    %   \resumeItemNoBullet{Thesis}{Guided Robust Visual Navigation with Deep Learning}
+      \resumeItemNoBullet{GPA}{89/100}
+      \resumeItemNoBullet{相关课程}{计算机安全与隐私、计算机系统高级专题、语言设计与实现高级专题、多核编程高级研究专题}
+    
+    \resumeItemNoBullet{硕士论文}{软件系统形式化验证中的虚假保障研究，\href{https://uwspace.uwaterloo.ca/bitstream/handle/10012/20231/Ji_Ru.pdf?sequence=3}{\textcolor{linkblue}{链接}}}
+
+    \resumeItemNoBullet{导师}{Meng Xu，助理教授}
+    }
+    
+    \resumeSubheading
+      {北京邮电大学，网络空间安全}{中国北京}     {工学学士}{2017年8月 - 2021年7月}{
+      \resumeItemNoBullet{GPA}{3.66/4}
+      \resumeItemNoBullet{相关课程}{金融安全基础、汇编语言与逆向工程、现代密码学、操作系统内核、概率与统计、Web 开发基础、软件安全、网络安全}
+      \resumeItemNoBullet{本科论文}{诈骗区块链地址检测工具的设计与实现，\href{https://github.com/Kindhearted57/Bachelor_thesis/blob/main/bitcoin_abuse.pdf}{\textcolor{linkblue}{链接}}}
+
+    }
+    
+    
+  \resumeSubHeadingListEnd
+
+\shorterSection{\textcolor{titleblue}{工作经历}}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Move Industries}{远程} {安全工程师}{2025年11月 - 至今}{
+\item{\textbf{产品与协议安全}: 负责 Move 智能合约、钱包、金库及区块链基础设施的安全审查；输出可执行的审计报告、验证修复方案，并与外部安全机构协调审计范围及漏洞整改。}
+
+	\textbf{核心技能}: Move、智能合约审计、协议设计审查、威胁建模、漏洞修复
+        \vspace{-5pt}
+
+\item{\textbf{安全事件响应}: 应对正在发生的攻击与安全事件，快速定位存在漏洞的代码路径并评估协议影响；开发和审查紧急补丁、验证修复效果，并协调安全版本发布及后续加固。}
+
+	\textbf{核心技能}: 应急响应、漏洞研判、根因分析、紧急补丁开发、补丁验证
+        \vspace{-5pt}
+
+\item{\textbf{AI 辅助安全审计}: 面向 Move 合约和区块链基础设施构建智能体审计系统，通过历史审计发现与人工反馈持续优化检测能力；部署与 Slack 集成的自动化流程，支持按需对代码仓库及指定提交进行审计。}
+
+	\textbf{核心技能}: 大语言模型智能体、安全自动化、提示词工程、静态分析、审计基准测试
+        \vspace{-5pt}
+
+\item{\textbf{核心协议与基础设施开发}: 为 Aptos Core 提交补丁和链上治理升级，涉及 Move VM 功能开关、Gas 配置、Framework 模块及状态同步；解决跨子系统合并冲突，将上游改动集成至 Movement 代码库。为归档全节点启用连续备份，定位启动模式导致的内存溢出与状态不完整问题，并在本地及主网节点验证数据库恢复。}
+
+	\textbf{核心技能}: Rust、Aptos Core、Move VM、交易执行、状态同步、备份与恢复、链上治理
+        \vspace{-5pt}
+
+\item{\textbf{持续安全测试}: 开发并维护由虚拟机模糊测试、上游漏洞扫描和代码合并请求审计组成的安全流水线；持续跟踪上游关键安全改动，并提交补丁以加固网络及状态同步逻辑。}
+
+	\textbf{核心技能}: 模糊测试、Rust、Aptos Core、CI/CD 安全、漏洞管理
+        \vspace{-5pt}
+    }
+
+    \resumeSubheading
+      {华为技术加拿大有限公司}{加拿大万锦市} {研究助理 - 智能测试团队}{2024年2月 - 2025年10月}{
+\item{\textbf{模型检测}: 使用 P 语言对华为 Taurus 多主数据库的核心逻辑进行建模，发现边界场景并报告潜在并发缺陷。}
+
+	\textbf{核心技能}: 模型检测、P 语言、形式化验证、分布式系统、并发建模
+        \vspace{-5pt}
+        
+
+
+\item{\textbf{大语言模型驱动的基于模型测试}: 提出生成流程优化方案，使成功率提升 50\%、接受率提升 33.4\%；使用大语言模型构建 UML 评估流水线，准确率达到 90\%。}
+
+	\textbf{核心技能}: 基于模型的测试、测试自动化、UML、提示词工程、Python、大语言模型评估
+        \vspace{-5pt}
+        
+
+\item{\textbf{大语言模型驱动的需求工程}: 开发智能体系统，自动修复不完整的软件需求文档。}}
+
+	\textbf{核心技能}: 需求工程、信息检索、RAG、智能体框架、LangGraph
+        \vspace{-5pt}
+  \resumeSubHeadingListEnd
+
+% %-----------ACADEMIC PROJECTS AND INTERNSHIPS-----------------
+% \shorterSection{Academic Projects and internships}
+%   \resumeSubHeadingListStart
+%   \small
+%     \item{
+%      \textbf{Languages}{: Python, C++, SQL, Java, Swift}
+%      \hfill
+%      \textbf{Technologies}{: GCP, AWS, GitHub, GitLab, Docker}
+%     }
+%     \vspace{-5pt}
+%     \item{
+%      \textbf{Libraries}{: TensorFlow, PyTorch, Keras, Scikit-Learn, Numpy, Pandas, Spark, Jupyter, OpenCV, PIL, OpenCL, OpenGL, CUDA}
+%     }
+% \resumeSubHeadingListEnd
+
+\shorterSection{\textcolor{titleblue}{论文发表}}
+  \resumeSubHeadingListStart
+
+        \item{Finding Specification Blind Spots via Fuzz Testing, \textbf{Ru Ji}, Meng Xu, \textbf{IEEE Symposium on
+Security and Privacy (S\&P) 2023}, \href{https://ieeexplore.ieee.org/document/10179438}{\textcolor{linkblue}{论文}}, \href{https://github.com/watssec/FAST}{\textcolor{linkblue}{代码}}, \href{https://www.youtube.com/watch?v=VVjYYDcTbPc&ab_channel=IEEESymposiumonSecurityandPrivacy}{\textcolor{linkblue}{演讲}}}
+	
+	本文提出 FAST 框架，用于检测形式化规范的不完整性。该框架首先定位规范缺口，再利用测试套件判断缺口是有意设计还是遗漏所致。FAST 应用于 s2n-tls 和 Diem 支付网络，分别确认了 13 个和 21 个规范盲点。
+	
+	\textbf{*真实项目发现}（Github \href{https://github.com/watssec/FAST}{\textcolor{linkblue}{仓库}}）：\textbf{Move} Diem 支付网络 - 合并请求 \href{https://github.com/diem/diem/pull/10152}{\textcolor{linkblue}{1}} \href{https://github.com/diem/diem/pull/10176}{\textcolor{linkblue}{2}} \href{https://github.com/diem/diem/pull/10178}{\textcolor{linkblue}{3}}；s2n-tls - \href{https://mesquite-train-690.notion.site/Missing-specs-in-s2n-tls-90e3e6221e8b42ce84c788491cdc2a3f} {\textcolor{linkblue}{报告}}
+	
+	\textbf{核心技能}: 变异测试、模糊测试、LLVM、智能合约、形式化验证、C++、Move、Rust
+	  
+        \vspace{-5pt}
+        
+        \item{DEPOSafe: Demystifying the Fake Deposit Vulnerability in Ethereum Smart Contracts, \textbf{Ru Ji}, Ningyu He, Lei Wu, Haoyu Wang, Guangdong Bai and Yao Guo, \textbf{International Conference on Engineering of Complex Computer Systems (ICECCS), 2020}, \href{https://ieeexplore.ieee.org/abstract/document/9376204}{\textcolor{linkblue}{论文}}}
+        
+        虚假充值是区块链生态中针对交易所和代币的典型攻击之一，曾造成大量经济损失。本文首次系统分析虚假充值漏洞，总结其核心模式，并提出自动化工具检测和验证 ERC-20 智能合约中的虚假充值问题。DEPOSafe 分析了 176,000 个 ERC-20 合约，识别出超过 7,000 个存在漏洞的合约。
+        
+        \textbf{核心技能:} Python、智能合约分析、Bash
+        
+        \vspace{-5pt}
+        \item{Characterizing Cryptocurrency Exchange Scams, Pengcheng Xia, Haoyu Wang, Bowen Zhang, \textbf{Ru Ji}, Bingyu Gao, Lei Wu, Xiapu Luo and Guoai Xu, \textbf{Computers \& Security, 2020}, \href{https://www.sciencedirect.com/science/article/abs/pii/S0167404820302662}{\textcolor{linkblue}{论文}}}
+        
+        加密货币交易所长期受到攻击者关注，并面临大量诈骗活动。本文首次对加密货币交易所诈骗进行识别与特征分析，共识别出 94 个诈骗域名家族和 30 个仿冒应用家族。
+        
+        \textbf{核心技能:} 数据采集与分析、网络爬虫、聚类分析
+        
+  \resumeSubHeadingListEnd
+  \begin{comment}
+%-----------EXPERIENCE-----------------
+\shorterSection{\textcolor{titleblue}{Selected Projects}}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Efficient external BST on GPU and OpenMP (a team of two)}{Waterloo, Canada}
+      {CS 798 Multicore Programming}{May 2023}
+      % what why how
+      
+       \labelitemii{Generic CPU data structures supported by C++ are not inherently compatible with libraries supporting parallel running.}
+       
+      \labelitemii{Designed and optimized external binary search tree on OpenMP and GPU.}
+
+  
+      \if 0
+       \resumeSubheading
+      {Performance Analysis of Garbage Collection}{Waterloo, Canada}
+      {CS 842 Programming Language}{Dec 2022}
+      
+          I created baseline, and distributed testing data, performed performance analysis on the garbage collector of Go, C, Python respectively, and provided the results.
+      \fi
+      \resumeSubheading
+      {Blockchain Ledger Condense Algorithm}{Beijing, China}
+      {National Cryptography Competition}{Oct 2019}
+      
+      \labelitemii{Rubbish information on the blockchain ledger occupies the space on the ledger.}
+      
+      \labelitemii{Used chameleon algorithm to achieve editable blockchain ledger. }
+      
+      \labelitemii{Implemented verifiable secret sharing to ensure that only certified individuals have the ability to vote for a deletion.}
+     
+      \resumeSubheading
+      {Secure Online Drive (a team of five)}{Beijing, China}
+      {}{Aug 2019}
+      
+     \labelitemii{Created a secure online drive based on C/S architecture.}
+     
+     \labelitemii{Implemented SSL to ensure the security of data transfer.}
+     
+     \labelitemii{Implemented AES to ensure the safety of data stored in the server.} 
+
+  \resumeSubHeadingListEnd
+
+\shorterSection{\textcolor{titleblue}{Research Experience}}
+  \resumeSubHeadingListStart
+    \item{\textbf{Research Assistant in \href{https://howiepku.github.io/}{\textcolor{linkblue}{Security PRIDE}} } \hfill  Beijing University of Posts and Telecommunications, 2019.8 - 2021.6}
+   
+    \vspace{-5pt}
+
+    \item{\textbf{Research Assistant in \href{https://gossip.team/}{\textcolor{linkblue}{G.O.S.S.I.P}}} \hfill  Shanghai Jiaotong University, 2021.6 - 2021.9}
+        
+   
+    \vspace{-5pt}
+    
+    \item{\textbf{Research Assistant in \href{https://crysp.uwaterloo.ca/}{\textcolor{linkblue}{CrySP}}} \hfill  University of Waterloo, 2022.1 - 2023.1}
+    
+    
+  \resumeSubHeadingListEnd
+  \end{comment}
+%-----------PROJECTS/SKILLS-----------------
+\if 0
+\shorterSection{\textcolor{titleblue}{Teaching Experience}}
+  \resumeSubHeadingListStart
+    \item{\textbf{Instructor Apprentice, CS245, Logic and Computation} \hfill  University of Waterloo (Fall 2023)}
+    
+    \vspace{-5pt}
+
+    \item{\textbf{Teaching Assistant, CS458, Computer Security and Privacy} \hfill  University of Waterloo (Spring 2023, Fall 2022)}
+        
+   
+    \vspace{-5pt}
+    
+    \item{\textbf{Teaching Assistant, CS245, Logic and Computation} \hfill  University of Waterloo (Spring 2022, Winter 2023)}
+    
+
+    \vspace{-5pt}
+
+    \item{\textbf{Teaching Assistant, CS116, Introduction to Computer Science 2} \hfill University of Waterloo (Winter 2022)}
+    
+  \resumeSubHeadingListEnd
+\fi
+\shorterSection{\textcolor{titleblue}{荣誉奖项}}
+  \resumeSubHeadingListStart
+    \item{\textbf{IEEE Security \& Privacy 学生差旅资助} \hfill 美国旧金山，2023年5月}
+ 
+      \vspace{-5pt}
+ 
+      \item{\textbf{研究生科研奖学金} \hfill 滑铁卢大学，2022年1月 - 2024年1月}
+ 	
+      \vspace{-5pt}
+      
+      \item{\textbf{国际硕士优秀奖学金} \hfill 滑铁卢大学，2022年1月 - 2023年8月}
+      
+      \vspace{-5pt}
+      
+      \item{\textbf{北京市优秀毕业生} \hfill 中国北京，2021年6月}
+      \if 0
+      \vspace{-5pt}
+      
+      \item{\textbf{2nd Scholarship} \hfill Beijing University of Posts and Telecommunications, China, 2018/2019/2020}
+      
+       \vspace{-5pt}
+       
+      \item{\textbf{Outstanding Student Leader} \hfill Beijing University of Posts and Telecommunications, China, 2018/2019/2020}
+        
+       \vspace{-5pt}
+       
+      \item{\textbf{First Prize in National Cryptography Competition} \hfill Beijing, China, Nov 2019}
+             
+      \vspace{-5pt}
+      
+      \item{\textbf{Second Prize in the National Mathematical Modeling Competition} \hfill Beijing, China, Aug 2019}
+      
+      \vspace{-5pt}
+           
+      \item{\textbf{First Prize in the 3rd National English Forum on Electric Power and Humanities} \hfill Beijing, China, May 2019}   \
+            
+       \vspace{-5pt}     
+         
+      \item{\textbf{First Prize in National English Competition for University Students} \hfill Beijing, China, May 2018}
+       \fi
+
+  \resumeSubHeadingListEnd
+
+%-----------Addtional Experience & Achievements-----------------
+\shorterSection{\textcolor{titleblue}{专业技能}}
+  \resumeSubHeadingListStart
+
+     
+      \resumeItemNoBullet{编程语言}{Rust、Python、Move、Solidity、C/C++、P}
+      \resumeItemNoBullet{框架与平台}{LLVM、Linux、PyTorch、LangChain、LangGraph、HuggingFace}
+      \resumeItemNoBullet{专业方向}{系统安全、区块链安全、模糊测试、编译器优化、编程语言安全、大语言模型应用、RAG、模型检测}
+
+     \resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}
